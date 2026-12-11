@@ -1,7 +1,7 @@
 <h2 align="center">👋 Hello! I'm Harsh</h2>
 <p align="center">
   <!-- <a href="https://blog.athulcyriac.in">Blog</a> • -->
-  <a href="https://www.linkedin.com/in/gajabi/">Linkedin</a>
+  <a href="https://www.linkedin.com/in/gajabi/">Linkedin</a> | <a href="https://x.com/HarshGajabi">Twitter/X</a>
 </p>
 
 - 🎧 I'm a recent Computer Science grad from the University of Toronto. I've previously worked at Amazon and Modern Campus as a Software Engineer during my Co-op year.
